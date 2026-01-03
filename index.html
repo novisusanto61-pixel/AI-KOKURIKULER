@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generator RPK</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Custom print styles to help with copying/printing */
+      @media print {
+        body { margin: 0; padding: 0; }
+        .no-print { display: none; }
+      }
+      /* Ensure tables look like tables in the preview */
+      .rpk-preview table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 1rem;
+      }
+      .rpk-preview th, .rpk-preview td {
+        border: 1px solid black;
+        padding: 8px;
+        text-align: left;
+        vertical-align: top;
+      }
+      .rpk-preview h2 {
+        font-size: 1.5rem;
+        font-weight: bold;
+        margin-top: 1.5rem;
+        margin-bottom: 0.5rem;
+      }
+      .rpk-preview h3 {
+        font-size: 1.25rem;
+        font-weight: bold;
+        margin-top: 1rem;
+        margin-bottom: 0.5rem;
+      }
+      .rpk-preview ul, .rpk-preview ol {
+        margin-left: 1.5rem;
+        margin-bottom: 1rem;
+      }
+      .rpk-preview li {
+        margin-bottom: 0.25rem;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+</head>
+  <body class="bg-gray-50 text-gray-900">
+    <div id="root"></div>
+  </body>
+</html>
